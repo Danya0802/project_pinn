@@ -1,0 +1,14 @@
+# Скомпилированные файлы (C / C++)
+*.exe
+*.out
+*.o
+*.obj
+a.out
+
+# Системные файлы macOS и Windows
+.DS_Store
+Thumbs.db
+
+# Настройки редакторов кода
+.vscode/
+.idea/
